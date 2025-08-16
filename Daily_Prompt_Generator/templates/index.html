@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Writing Prompt</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="icon">
+      Daily Writing Prompt
+    </h1>
+    <p class="prompt">{{ prompt }}</p>
+    <form method="get">
+      <button type="submit">Get New Prompt</button>
+    </form>
+  </div>
+</body>
+</html>
+
